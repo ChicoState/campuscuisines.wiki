@@ -6,7 +6,11 @@ Our project, Campus Cuisine, addresses the lack of transparency between resident
 
 ## Methods
 
-We first searched the web for applications similar to ours. Although many applications include their own rating systems, we found none dedicated to reviewing campus dining halls that we could compare directly. Because of this, we chose to compare our project with Yelp. We conducted a heuristic evaluation of all of Yelp’s components to determine what worked well for users and what could be considered inconveniences. We thoroughly looked at components such as account creation, support documentation, and overall website navigation.
+We first searched the web for similar applications and performed a competitive analysis to determine which applications could compete with ours, noting their strengths and weaknesses relative to ours. Because our project is fairly niche, the only comparable applications we could find were Chico State’s websites with information about food options and Yelp. Since Yelp covers a wide variety of categories, we focused our research on its food review and account creation components.
+
+Next, we conducted a heuristic evaluation of Yelp. We assessed the intuitiveness of its navigation, controls, support, and visuals by rating ten components on a scale of 1 to 10: Visibility of System Status; Match Between System and the Real World; User Control and Freedom; Consistency and Standards; Error Prevention; Recognition Rather Than Recall; Flexibility and Efficiency of Use; Aesthetic and Minimalist Design; Help Users Recognize, Diagnose, and Recover from Errors; and Help and Documentation. We noted the strongest and weakest attributes among these categories and compared the findings of our three group members to reach a consensus.
+
+Finally, we created personas and updated our user stories to determine who might use our app and how we can meet their needs. We gave each persona goals, a backstory, and a personality to accomplish this.
 
 ## Findings
 
