@@ -30,4 +30,4 @@ These recommendations should/would be the guide towards revisions to both our mo
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Some caveats our UX team recognizes are that we have no actual user data or market research data. We mostly make inferences from online information and not user research. Additionally, the members of our UX team have little experience in this field and this is the first time we have performed the methods of evaluations that we used. It was also difficult to find competitors that offer competing services. There are a few known competitors with somewhat similar services but they don’t offer enough flexibility to fit our users’ needs.
