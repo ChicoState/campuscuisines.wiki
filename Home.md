@@ -1,12 +1,15 @@
 # Campus Cuisines
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Campus Cuisine is an application designed to address the lack of transparency between residents and the university dining hall. Although the main stage menu and hours are available online, there is no system for residents to review meals, and it can be difficult to find key information such as which dishes are safe for individuals with food allergies without actually going inside the dining hall. Campus Cuisine brings all of this information together in one place so residents know what to expect from the dining hall and its various stations.
 
 ## UX Team Members
 
-* **[Alexey Gavrushenko](https://github.com/agavrushenko/ux-agavrushenko)** - !!!List of Person A's primary contributions!!!
-* **[Edward Rodriguez] (!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
-* **[Joseph Lorenzo Bautista](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Alexey Gavrushenko](https://github.com/agavrushenko/ux-agavrushenko)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
+  * PhaseI - Executive summary, Caveats
+* **[Edward Rodriguez](https://github.com/er02869/ux-edwardrodriguez)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
+  * PhaseI - Introduction, Methods
+* **[Joseph Lorenzo Bautista](https://github.com/jldbautista/ux-jldbautista)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
+  * PhaseI - Findings, Conclusions
 
 # User-Centered Design Artifacts
 
@@ -19,7 +22,19 @@
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+Initial research and design concentrated on how Campus Cuisines can **improve transparency and accessibility** of dining hall for university students.
+ - Competitive analysis revealed **opportunities to capture a niche market** by addressing specific gaps in current competition:
+    - **No broadly available service exists** specifically for campus dining reviews, allowing for a **primary market position**.
+    - While general platforms provide a framework for reviews, they lack the granularity needed for dining hall-style establishments.
+ - Heuristic evaluation identified strengths in established design conventions, but also highlighted key areas for improvement:
+    - Using established concepts like star ratings, consistent layouts, and clear status updates gives **strength due to familiarity**.
+    - Cluttered design of a competitor suggests a need for **focused pages that prioritize the users' main tasks**.
+ - New personas and scenarios reflect insights into specific user experience needs:
+    - **Unified platform** for everything related to the dining hall.
+    - Easy way to **filter foods** by various categories.
+ - Sketches and diagrams illustrate initial concepts:
+    - **Consistent navigation and layouts** to minimize the learning curve for new users.
+    - **Scannable content** where menus and reviews are easily digestible, with **additional details available on demand**.
 
 [Full phase I report](phaseI/)
 
