@@ -5,11 +5,11 @@ Campus Cuisine is an application designed to address the lack of transparency be
 ## UX Team Members
 
 * **[Alexey Gavrushenko](https://github.com/agavrushenko/ux-agavrushenko)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
-  * PhaseI - Executive summary, Caveats
+  * Phase I - Executive summary, Caveats
 * **[Edward Rodriguez](https://github.com/er02869/ux-edwardrodriguez)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
-  * PhaseI - Introduction, Methods
+  * Phase I - Introduction, Methods
 * **[Joseph Lorenzo Bautista](https://github.com/jldbautista/ux-jldbautista)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
-  * PhaseI - Findings, Conclusions
+  * Phase I - Findings, Conclusions
 
 # User-Centered Design Artifacts
 
