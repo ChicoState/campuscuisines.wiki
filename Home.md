@@ -37,7 +37,7 @@ Initial research and design concentrated on how Campus Cuisines can **improve tr
     - **Scannable content** where menus and reviews are easily digestible, with **additional details available on demand**.
 
 [Full phase I report](phaseI/)
-
+<!-- 
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
@@ -53,3 +53,4 @@ Initial research and design concentrated on how Campus Cuisines can **improve tr
 !!!Put phase II Executive Summary here!!!
 
 [Full phase III report](phaseIII/)
+-->
