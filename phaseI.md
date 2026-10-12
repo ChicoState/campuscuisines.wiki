@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Campus Cuisine is an application designed to address the lack of transparency between residents and the university dining hall. Although menus and hours are available online, there is no system for students to review meals, and it can be difficult to find key information, such as which dishes are safe for individuals with food allergies, without actually going inside the dining hall. Campus Cuisine brings all of this information together in one place so residents know what to expect from the dining hall and its various stations. This phase of the project was focused on researching the competition and designing the core components of the review system.
+Campus Cuisines is an application designed to address the lack of transparency between residents and the university dining hall. Although menus and hours are available online, there is no system for students to review meals, and it can be difficult to find key information, such as which dishes are safe for individuals with food allergies, without actually going inside the dining hall. Campus Cuisines brings all of this information together in one place so residents know what to expect from the dining hall and its various stations. This phase of the project was focused on researching the competition and designing the core components of the review system.
 
 ## Methods
 
@@ -14,7 +14,7 @@ Finally, we created personas to gain an understanding of how users may interact 
 
 ## Findings
 
-Our competitive analysis did not identify an application dedicated to reviewing food for campus dining halls that we could use for direct comparison. However, we identified Yelp as a useful comparison since it allows users to read, write, and review different dining experiences. This finding alone suggests an opportunity for Campus Cuisine to adapt and become a familiar review system for Chico State specifically. 
+Our competitive analysis did not identify an application dedicated to reviewing food for campus dining halls that we could use for direct comparison. However, we identified Yelp as a useful comparison since it allows users to read, write, and review different dining experiences. This finding alone suggests an opportunity for Campus Cuisines to adapt and become a familiar review system for Chico State specifically. 
 
 Our heuristic evaluations of Yelp scored around 8/10, showing a decent and overall good usability within our evaluation. We looked at account creation, support documentation, and website navigation. These areas gave a good general foundation and framework for consideration towards how users would access information, contribute reviews, and find help within the app. We found that Yelp's familiar labels, star ratings, consistent layouts, and clear status updates make browsing and comparing options easier when filters were applied.
 
@@ -24,7 +24,7 @@ Our personas and scenarios focused on residents looking at menus, reading and wr
 
 ## Conclusions
 
-Based on our heuristic evaluations of Yelp, Campus Cuisine should use consistent layouts, familiar star ratings, and clear navigation in order to help users find menu items and reviews with minimal learning. 
+Based on our heuristic evaluations of Yelp, Campus Cuisines should use consistent layouts, familiar star ratings, and clear navigation in order to help users find menu items and reviews with minimal learning. 
 
 Yelp's lower score for minimalist design supports keeping Campus Cuisines' pages focused on users' main task. Menus and reviews should be easy to scan, with additional details available when needed. Additionally, future filtering options could help residents narrow down the results by station or dietary information without overwhelming the initial interface. 
 
