@@ -42,6 +42,15 @@ Initial research and design concentrated on how Campus Cuisines can **improve tr
 
 **Executive Summary**
 
+Cognitive Walkthroughs and the informal feedback focused on **refining the design**.
+ - Cognitive Walkthroughs reaffirmed the **importance of easy navigation** that matches users' previous experiences.
+ - Informal feedback provided an insight into the **features users actually want**:
+    - Adding a **review history** for each user.
+    - Some feature suggestions highlighted the **scope limit of the project** due to the time constrains.
+ - Wireframes **elucidated design decisions** from lower fidelity artifacts:
+    - Settle **specific fields** required during data entry.
+    - Appropriate separation of features by page for **better mental model**.
+
 [Full phase II report](phaseII/)
 <!-- 
 # Phase III: Prototypes and User Testing
