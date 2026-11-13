@@ -6,9 +6,9 @@ Campus Cuisines is an application designed to address the lack of transparency b
 
 ## Methods
 
-In this phase, we utilized a two-question Cognitive Walkthrough as the only research method. The current set of wireframes, along with the two scenarios developed in Phase 1, was posted for other UX Student Evaluators to analyze. Two separate UX Student Evaluators engaged with our scenarios, one each. Based on the wireframes available during this sprint, both evaluators walked through the wireframes from the perspective of their selected persona.
+In this phase, we utilized a two-question Cognitive Walkthrough as the main research method. The current set of wireframes, along with the two scenarios developed in Phase 1, was posted for other UX Student Evaluators to analyze. Two separate UX Student Evaluators (n=2) engaged with our scenarios, one each. Based on the wireframes available at the time of the walkthrough, both evaluators walked through the wireframes from the perspective of their selected persona.
 
-For the first persona, one evaluator attempted to find gluten-free dishes due to an allergy. For the second, the other evaluator simulated trying to find the most enticing dish in the minimum amount of time. We divided each walkthrough into steps, basing each step on two specific questions: Will the user know what to do at this step? If the user makes the right decision, will they know that they made the correct decision? At each step, we documented how the evaluator interacted with the application based on these two questions, recording their reactions and decisions.
+For the first persona, the evaluator attempted to find gluten-free dishes due to an allergy. For the second, the evaluator simulated trying to find the most enticing dish. The evaluators recorded the steps they made, basing each step on two specific questions: Will the user know what to do at this step? If the user makes the right decision, will they know that they made the correct decision? The evaluators submitted their list of steps with answers to both of these questions to our team for review.
 
 ## Findings
 
