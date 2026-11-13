@@ -26,3 +26,5 @@ Based on the cognitive walkthroughs, the UX team recommended implementing clearl
 
 ## Caveats
 
+Some caveats our UX team recognizes are that: the research method, Cognitive Walkthrough, was not performed by professionals, but by other UX students who may have limited relevant experience. Additionally, the Cognitive Walkthrough was done on an incomplete set of wireframes. If all wireframes were present in their final form, the results of the walkthrough would have been more insightful and reflective of the actual state of the design. Another caveat inherent to the research method is that the Cognitive Walkthrough evaluates how easy is a system is to learn for new or infrequent users. Therefore, the results we got are most applicable for improving learnability and not necessarily other aspects of UX.
+
