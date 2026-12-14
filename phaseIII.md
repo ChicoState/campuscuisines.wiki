@@ -1,4 +1,4 @@
-# Phase II: Prototypes and User Testing
+# Phase III: Prototypes and User Testing
 
 ## Introduction
 
