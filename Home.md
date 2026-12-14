@@ -51,12 +51,11 @@ Phase II focused on **refining the design** through Cognitive Walkthroughs and i
     - Organizing features into specific pages to create a **clearer mental model**.
 
 [Full phase II report](phaseII/)
-<!-- 
+
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Executive Summary here
 
 [Full phase III report](phaseIII/)
--->
