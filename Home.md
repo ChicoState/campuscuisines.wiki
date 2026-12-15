@@ -5,7 +5,7 @@ Campus Cuisines is an application designed to address the lack of transparency b
 ## UX Team Members
 
 * **[Alexey Gavrushenko](https://agavrushenko.github.io/ux-agavrushenko/)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes, Cognitive Walkthrough (for another team), prototype design, Pilot Test moderating
-  * Phase I/II/III - Executive summary, Caveats
+  * Phase I/II/III - Executive summary, Caveats, Proofreading
 * **[Edward Rodriguez](https://er02869.github.io/ux-edwardrodriguez)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes
   * Phase I/II/III - Introduction, Methods, prototype design, Pilot Test moderating
 * **[Joseph Lorenzo Bautista](https://jldbautista.github.io/ux-jldbautista)** - Competitive analysis, Personas and Scenarios, Initial sketches, Wireframes, Cognitive Walkthrough (for another team), prototype design, Pilot Test moderating
