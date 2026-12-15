@@ -5,7 +5,7 @@ Campus Cuisines is an application designed to address the lack of transparency b
 
 
 ## Methods
-The Campus Cuisines Usability Engineering team conducted Pilot tests with users on December 8th, 2026 (n = 6). Before testing began, all three Usability Engineers collaborated to generate a [Prototype ](https://www.figma.com/proto/W9a6GCqYMWIP05OR7jDhO0/Prototype--Alt.-color-?node-id=6002-1845&starting-point-node-id=6002%3A1845&t=JipTMR4KmaW90aif-1)of the Campus Cuisines application, fill out an IRB form, create an Informed Consent Form, and generate a Protocol/Script for the study. The Protocol outlines the structure of the study, including what tasks the participants are asked to complete and what data will be collected/measured during the study. During the planning for the Pilot Test, the UX team determined that the main focus of this study would be finding ways to improve current functionality and implement features.
+The Campus Cuisines Usability Engineering team conducted Pilot tests with users on December 8th, 2026 (n = 6). Before testing began, all three Usability Engineers collaborated to generate a [Prototype](https://www.figma.com/proto/W9a6GCqYMWIP05OR7jDhO0/Prototype--Alt.-color-?node-id=6002-1845&starting-point-node-id=6002%3A1845&t=JipTMR4KmaW90aif-1) of the Campus Cuisines application, fill out an IRB form, create an Informed Consent Form, and generate a Protocol/Script for the study. The Protocol outlines the structure of the study, including what tasks the participants are asked to complete and what data will be collected/measured during the study. During the planning for the Pilot Test, the UX team determined that the main focus of this study would be finding ways to improve current functionality and implement features.
 
 Participants for the study were peers from the Usability Engineering class. During our December 3rd lecture, students logged into a Google Sheet posted by our professor and assigned themselves to a 30-minute session with someone from our Usability team. 6 students signed up to participate in the Pilot Test. It was determined that the only requirement for this study was that the participant must be over the age of 18 and enrolled in our course. 
 
@@ -75,3 +75,4 @@ For future versions, the team should also consider adding a search bar, more fil
 
 ## Caveats
 
+The most significant Caveat to this sprint was participant selection. The CampusCuisines team was heavily limited by the pool of participants, as well as the way that participants were selected for the Pilot Test. Because of that, a few participants did not satisfy our initial selection criteria, making their feedback less useful. The UX team is also inexperienced in administering Pilot Tests, which contributed to how smoothly the study went.
