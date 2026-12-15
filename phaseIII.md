@@ -37,6 +37,10 @@ All 6 participants for the pilot evaluations and test, gave us a total of 60 tas
 | 9. Find the highest rated dish | 6/6 | 4.5 | 4.3 | 5/6 |
 | 10. Report a review | 6/6 | 4.8 | 4.0 | 6/6 |
 
+<img width="561" height="264" alt="Difficulty" src="https://github.com/user-attachments/assets/501eb608-760e-43d4-a4be-aa6363a4ed64" />
+<img width="561" height="264" alt="Satisfaction" src="https://github.com/user-attachments/assets/7e1d151d-0274-4601-8553-74e40df7b0ea" />
+
+
 Getting started, 3 of the 6 participants said that they used similar apps such as Yelp, Google Reviews, Google Maps, and DoorDash. These apps showed review scores, reviews from actual users, photos, and filters as the features they want to see most. 
 
 With this, 3 trends and points stood out the most:
