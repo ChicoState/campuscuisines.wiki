@@ -76,7 +76,14 @@ Compared to Phase II, where the evaluators couldn't really find their way throug
 
 For future versions, the team should also consider adding a search bar, more filters, and photos, since those were other aspects that the participants suggested.
 
+**Aspects affirmed to remain as-is**
+
+1. App's overall organization.  
+
+2. Simplicity of the design.  
+
+3. Ease of access of core features like food reviews.  
 
 ## Caveats
 
-One of the caveats is that the study was performed by students and not professional researchers.The most significant Caveat to this sprint was, however, participant selection. The CampusCuisines team was heavily limited by the pool of participants, as well as the way that participants were selected for the Pilot Test. Because of that, a few participants did not satisfy our initial selection criteria, making their feedback less useful. The UX team is also inexperienced in administering Pilot Tests, which contributed to how smoothly the study went.
+One of the caveats is that the study was performed by students and not professional researchers. The most significant Caveat to this sprint was, however, participant selection. The CampusCuisines team was heavily limited by the pool of participants, as well as the way that participants were selected for the Pilot Test. Because of that, a few participants did not satisfy our initial selection criteria, making their feedback less useful. The UX team is also inexperienced in administering Pilot Tests, which contributed to how smoothly the study went.
