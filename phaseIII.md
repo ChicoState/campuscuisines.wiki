@@ -22,10 +22,55 @@ After the entire Pilot Test is finished, Facilitators record the data collected,
 
 ## Findings
 
+All 6 participants for the pilot evaluations and test, gave us a total of 60 task attempts. With the full results, and no ID for the users interviewed, being in our [data spreadsheet](https://docs.google.com/spreadsheets/d/1BlYs6fzywePH5o1AiO3c2S7AqLxV3GteocNOfEVss9o/edit?gid=0#gid=0). Overall, the interviewed users completed 59/60 attempts (98%). With an average rate of tasks being 4.7 out of 5 for difficulty (5 being easy) and 4.5 out of 5 for satisfaction.
+
+| Task | Completed | Avg. Difficulty | Avg. Satisfaction | Wrong Turn First |
+|---|---|---|---|---|
+| 1. View the menu | 6/6 | 4.8 | 4.8 | 0/6 |
+| 2. Find reviews for a dish | 6/6 | 4.0 | 3.8 | 6/6 |
+| 3. Filter the menu | 6/6 | 4.8 | 4.8 | 0/6 |
+| 4. Write a review | 6/6 | 5.0 | 4.3 | 0/6 |
+| 5. View announcements | 6/6 | 5.0 | 5.0 | 0/6 |
+| 6. Find a dish's details | 6/6 | 4.7 | 4.7 | 4/6 |
+| 7. View your review history | 6/6 | 4.0 | 4.3 | 4/5 |
+| 8. Submit a new dish | 6/6 | 5.0 | 4.5 | 0/6 |
+| 9. Find the highest rated dish | 6/6 | 4.5 | 4.3 | 5/6 |
+| 10. Report a review | 6/6 | 4.8 | 4.0 | 6/6 |
+
+Getting started, 3 of the 6 participants said that they used similar apps such as Yelp, Google Reviews, Google Maps, and DoorDash. These apps showed review scores, reviews from actual users, photos, and filters as the features they want to see most. 
+
+With this, 3 trends and points stood out the most:
+
+**Participants expected the star ratings to be functional and clickable.** As we can see in Task 2 and 10, all six users first tried to reach reviews by clicking a dish's stars or the menu preview on the homepage. With task 2 receiving the lowest score of the study (4.0 difficulty and 3.8 satisfaction), and three participants said directly that the stars look like they would open up the reviews. Two users also said that working stars would serve as an improvement in the debrief. 
+
+**Submitting gave no confirmation or any actions.** Four of the six user participants said that nothing told them whether their review, new dish, or report had actually occurred and happened. This shows in the ratings with three submission tasks (4, 8, and 10) were all rated very easy, but satisfaction dropped on each. With task 10 having the largest gap, with one user rating their satisfaction a 2. So "feedback on actions" and "more confirmation feedback" were also two of the improvements the users suggested. 
+
+**Participants were sometimes lost and unsure where they were.** With task 7 being the only task where a user failed, the sign in page made them think that they had gone the wrong way, and they backed out. Four of the five participants who completed it checked the Reviews page first, and one said that it wasn't really obvious whether they were signed in or not. With another user mistaking the "recent review" list on the homepage for their own reviews. And in task 6 and 9, most participant also went to the Reviews page before finding the correct answer on the Menu page, and two participants said the two pages look very similar. 
+
+User participants also made a few small observations. The menu doesn't say whether it shows today's dishes or the whole week's, station names are hard to see in the dish list, the top row of the report pop up was unclear, and users wanted to sort dishes by ratings and filter out more options in regards to that. 
+
+So overall, several parts of the design and prototype tested pretty well. Viewing announcements got perfect scores from every participants, who called the icon very familiar and easy to spot. Filtering the menu, writing a review, and submitting a dish were all rated very easy. With five of the six participants saying the app's organization made sense, and the most enjoyable parts were its simplicity, its overall design, and the ease of reaching food reviews. As for improvements and new features suggested, the participants mostly requested a search bar, more filters, and more use of images, with a single request for dark mode and a link to the campus to go box service system.
 
 
 ## Conclusions
 
+Compared to Phase II, where the evaluators couldn't really find their way through the different pages, this pilot evaluation showed that our navigation and overall design has improved quite a lot. With participants nearly completing every task, usually on their first attempt. The remaining problems and issues are smaller, and most come from the app prototype itself and its overall response in regards to users expectations. 
+
+**Recommended Changes**
+
+1. **Make the star ratings clickable**, so that when clicked, it shows the reviews for that specific dish. 
+
+2. **Confirm every submission.** After a user posts a review, add a dish, or files a report, show a short confirmation message. 
+
+3. **Show whether the user is signed in.** For instance, show their name or profile icon in the header. 
+
+4. **Make the Menu and Reviews page look more distinct.** Make clear page titles and highlighted navigation icons for each of the different pages. 
+
+5. **Label the menu's date and make station names easier to see.** 
+
+6. **Add sorting by ratings** or a "Most Popular" section, and **clarify the labels at the top of the report pop up.**
+
+For future versions, the team should also consider adding a search bar, more filters, and photos, since those were other aspects that the participants suggested.
 
 
 ## Caveats
