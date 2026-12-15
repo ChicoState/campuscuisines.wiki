@@ -79,4 +79,4 @@ For future versions, the team should also consider adding a search bar, more fil
 
 ## Caveats
 
-The most significant Caveat to this sprint was participant selection. The CampusCuisines team was heavily limited by the pool of participants, as well as the way that participants were selected for the Pilot Test. Because of that, a few participants did not satisfy our initial selection criteria, making their feedback less useful. The UX team is also inexperienced in administering Pilot Tests, which contributed to how smoothly the study went.
+One of the caveats is that the study was performed by students and not professional researchers.The most significant Caveat to this sprint was, however, participant selection. The CampusCuisines team was heavily limited by the pool of participants, as well as the way that participants were selected for the Pilot Test. Because of that, a few participants did not satisfy our initial selection criteria, making their feedback less useful. The UX team is also inexperienced in administering Pilot Tests, which contributed to how smoothly the study went.
