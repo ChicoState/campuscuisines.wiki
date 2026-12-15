@@ -56,6 +56,10 @@ Phase II focused on **refining the design** through Cognitive Walkthroughs and i
 
 **Executive Summary**
 
-Executive Summary here
+ - CampusCuisines Prototype application allows for a high fidelity look at the application.
+ - The Pilot Test was conducted and feedback from real users was recorded.
+    - Both Quantitative and Qualitative data was collected.
+    - Data revealed that the CampusCuisines application is simple and efficient.
+ - The CampusCuisines application is well received by users, but users want more emphasis on visual distinction between pages for better mental model.
 
 [Full phase III report](phaseIII/)
