@@ -1,7 +1,7 @@
 # Phase III: Prototypes and User Testing
 
 ## Introduction
-Campus Cuisines is an application designed to address the lack of transparency between residents and the university dining hall. Although the main stage menu and hours are available online, there is no system for residents to review meals, and it can be difficult to find key information such as which dishes are safe for individuals with food allergies without actually going inside the dining hall. Campus Cuisines brings all of this information together in one place so residents know what to expect from the dining hall and its various stations.
+Campus Cuisines is an application designed to address the lack of transparency between residents and the university dining hall. Although the main stage menu and hours are available online, there is no system for residents to review meals, and it can be difficult to find key information such as which dishes are safe for individuals with food allergies without actually going inside the dining hall. Campus Cuisines brings all of this information together in one place so residents know what to expect from the dining hall and its various stations. The goal of this sprint was to conduct a Pilot Test and gain insight from real users.
 
 
 ## Methods
