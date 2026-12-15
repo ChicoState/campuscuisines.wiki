@@ -56,10 +56,15 @@ Phase II focused on **refining the design** through Cognitive Walkthroughs and i
 
 **Executive Summary**
 
- - CampusCuisines Prototype application allows for a high fidelity look at the application.
- - The Pilot Test was conducted and feedback from real users was recorded.
-    - Both Quantitative and Qualitative data was collected.
-    - Data revealed that the CampusCuisines application is simple and efficient.
- - The CampusCuisines application is well received by users, but users want more emphasis on visual distinction between pages for better mental model.
+Phase III focused on **evaluating a high-fidelity prototype** of Campus Cuisines through a pilot usability test.
+
+ - Six classmates each attempted 10 tasks while thinking aloud and Quantitative plus Qualitative data was collected.
+    - They **completed 59 of 60 task attempts (98%)**, with average ratings of **4.7 out of 5 for ease** and **4.5 out of 5 for satisfaction**.
+ - The pilot test affirmed the prototype’s **simple design and overall organization**. Five of six participants said the organization made sense, and viewing announcements earned perfect scores for ease and satisfaction.
+ - Participant feedback and observed navigation identified three design priorities.
+    - Make **dish star ratings clickable** so users can open reviews for a specific dish where they see its rating.
+    - **Show feedback** after users post a review, add a dish, or report a review.
+    - **Distinguish the Menu and Reviews pages** and make sign-in status visible so users can find dish details and their own review history.
+ - The **small sample drawn from one class** limits how broadly the pilot findings apply to dining hall users.
 
 [Full phase III report](phaseIII/)
